@@ -1,0 +1,112 @@
+{
+  "version": "3.6.6",
+  "status": "failed",
+  "accepted": false,
+  "fullProgramCheckRun": false,
+  "semanticFiles": [
+    "src/ai/play-advisor-worker.ts",
+    "src/ai/nt-executable/planner/connected-cashout.d.mts",
+    "src/ai/nt-executable/planner/policies.ts",
+    "src/ai/nt-executable/planner/reserve-control.ts",
+    "src/ai/nt-executable/planner/route-core.d.mts",
+    "src/ai/nt-executable/runtime/candidate.ts",
+    "src/ai/nt-executable/runtime/fingerprint.ts",
+    "src/ai/nt-executable/runtime/legacy-anchor.ts",
+    "src/ai/nt-executable/runtime/legacy-public-long.d.mts",
+    "src/ai/nt-executable/runtime/observer-policy.ts",
+    "src/ai/nt-executable/runtime/product-advice.ts",
+    "src/ai/nt-executable/runtime/rollout.ts",
+    "src/ai/nt-executable/runtime/stream-prefix-sampler.ts",
+    "src/ai/nt-executable/shared/direct-proxy.ts",
+    "src/ai/nt-executable/shared/fast-play.ts"
+  ],
+  "syntaxOnlyFiles": [
+    "src/ui/App.tsx",
+    "vite.config.ts"
+  ],
+  "typescript": "5.9.3",
+  "fullPassEvidence": {
+    "fullPassGate": true,
+    "candidateGeneration": 7,
+    "phase": "paired96",
+    "boards": 96,
+    "tables": 288,
+    "legalPlays": 14976,
+    "summaryPath": "F:\\Bridge\\experiments\\nt-executable-core-v7-20261115\\runs\\paired96-v001\\SUMMARY.json",
+    "summarySHA256": "e7f22dce89df10025e91a07a035fa3baab9dbb299e1740ee6e05204eeb22c75d",
+    "auditPath": "F:\\Bridge\\experiments\\nt-executable-core-v7-20261115\\full96-audit\\paired96-v001_INDEPENDENT_AUDIT_v7.json",
+    "auditSHA256": "6bd30083f4cddea6475fc60eb9c0568c3b107a454b86c81e5783904be00a788a",
+    "freezePath": "F:\\Bridge\\experiments\\nt-executable-core-v7-20261115\\full96-configs\\sealed\\paired96-v001\\FREEZE.json",
+    "freezeSHA256": "bc0a30c9a07f81764c7db9fc095e0457ffe8763f3540fe66581a864356b9c8c4",
+    "executionIdentity": "bee6129b844227c7a84c9a259b83298c9b393e4734bc5da5f9d2bb9c445ecea9",
+    "auditScriptSHA256": "83b00f3dc7f60bdb1e0eddf9169fdeb9d3e81936b99b64509d8d2a8e448b24d9",
+    "localExecutionIdentity": "552bb1a6ba481be14120fd138ce94b130dac938c360008012883fb345ce801bb",
+    "localAuditPath": "F:\\Bridge\\experiments\\nt-executable-core-v7-20261115\\audit\\local-v001_INDEPENDENT_AUDIT_v7.json",
+    "localAuditSHA256": "c2e2e68c2ff6a70e139c36bf9ae8641fc1dd91fc1045d6ae84444f0c059e7923",
+    "localAuditAdapterVersion": "generation7-mirrored-legacy-anchor-adapter4-v1",
+    "localAuditAdapterWasLocallyFrozen": false,
+    "originalFrozenLocalScriptPassed": false,
+    "localScript": "F:\\Bridge\\experiments\\nt-executable-core-v7-20261115\\audit\\audit_nt_executable_v10.py",
+    "localScriptSHA256": "97abda61524022e269a8813594378b84fe3225334dc0270163890c1a0a003a4a",
+    "localHelper": "F:\\Bridge\\experiments\\nt-executable-core-v7-20261115\\audit\\legacy_audit_v9.py",
+    "localHelperSHA256": "4de56af0cabd15de7c758ed1e03c8b863cd67046665bc41fce2306126abd4809",
+    "originalScriptSHA256": "bc45db6c85b27f8544c1405bbd5c0a01ee0ee7dcfb96fbfeab44c510d554954c",
+    "originalHelperSHA256": "4391e3ecb27cb18bf449c162669c2085b04db6d523b7fe652e5b0ce1a3f6c9e1",
+    "localAuditExecutionProvenancePath": "F:\\Bridge\\experiments\\nt-executable-core-v7-20261115\\audit\\LOCAL_AUDIT_EXECUTION_PROVENANCE_v001.json",
+    "localAuditExecutionProvenanceSHA256": "ff346cf9ad72d199bff6203e3fc333388be9ba6645ce733191fe4417d3ca4e67",
+    "calibrationPath": "F:\\Bridge\\experiments\\nt-executable-core-v7-20261115\\checks\\mechanism-v002.json",
+    "calibrationSHA256": "64551a0cc2760e80da20cbdf94ca999a740551a38247ed0145305218a2cc80a2",
+    "mirrorPath": "F:\\Bridge\\experiments\\nt-executable-core-v7-20261115\\checks\\mirror-v002.json",
+    "mirrorSHA256": "f16b44a3a387e76bb285fc857ceea796c683af1b12d92eda0be8649a5ca536e4",
+    "candidateBundleSHA256": "4b96a8a9a8e9b78e2df79647e79f8d9faadf490647399be2cdc9344920a182a9",
+    "hostBundleSHA256": "b2f7eb152133b4339a69387331a4609cfb522763114a4b9e94fabc8abf60c6bb",
+    "fullBindingCount": 4636,
+    "fullSnapshotCount": 1007,
+    "localBindingCount": 3753,
+    "localSnapshotCount": 124,
+    "policyExecutions": 0,
+    "builds": 0,
+    "releaseAccepted": false
+  },
+  "sourceSHA256": {
+    "src/ai/play-advisor-worker.ts": "5562430378aefd4f3a87f07447cdc425254218aa9f53eede676eaed6d8460a73",
+    "src/ai/nt-executable/planner/connected-cashout.d.mts": "2947a4d7df9f56acd884ebb286d23e6057fc65a9cf69db4df7689f5f184bedf8",
+    "src/ai/nt-executable/planner/policies.ts": "93165ef7af66c50e8e26afbfb3da7d07854d6cd408a81fdb124b9646313df6d4",
+    "src/ai/nt-executable/planner/reserve-control.ts": "1c5304f65371c45fe4b5d66a5d3cb2cc599d2dd20e046183e27843b5301b8f1d",
+    "src/ai/nt-executable/planner/route-core.d.mts": "31e9b4b910b988c069a1239b8a06d2a0710e855aed20102869b5129830530cc2",
+    "src/ai/nt-executable/runtime/candidate.ts": "6e9f52a3b5679ee1015be000cfc52a6a735f16aa1799a414d924bbfecacbdf92",
+    "src/ai/nt-executable/runtime/fingerprint.ts": "b0d9bce8c5a3e90588d8d2bdad6f8fea3f25ae5634c560d23b5ef3b780cfa75d",
+    "src/ai/nt-executable/runtime/legacy-anchor.ts": "60911ba459e037928d48c65d7107116e32ec039b3b33e75f66a4c5431f9331b3",
+    "src/ai/nt-executable/runtime/legacy-public-long.d.mts": "c4b59024f7902a6742235dec2ec5eb5b2514624df84de7b7eec4a49f541a98de",
+    "src/ai/nt-executable/runtime/observer-policy.ts": "1de9d4116fe4b2902913878ec5e56482ed3e5f007734791accb9643365b940db",
+    "src/ai/nt-executable/runtime/product-advice.ts": "b0d04b1b19d7335284c14e457f2de1172810551b9d48df60922f27ba4035805e",
+    "src/ai/nt-executable/runtime/rollout.ts": "36f2baead0ded986d2d3dd1d2af2cf1c5e9ccfbc6235b32a6779045ae44f285c",
+    "src/ai/nt-executable/runtime/stream-prefix-sampler.ts": "246261aa12956f664fed0ed8cffc054ad7ed9ca4a3b83d577b40996e3afbe996",
+    "src/ai/nt-executable/shared/direct-proxy.ts": "e3af1aaf6186453acdda7a584af7e75cbbd8911aca1a1e98dea9cafbdc484e58",
+    "src/ai/nt-executable/shared/fast-play.ts": "837493c3de171a59e3e8191e29a05013698eb45b980ad80523ace64e3825b0d7",
+    "src/ui/App.tsx": "f3ffbbe8f59f90b6187d0c4c36d6b7df7428f3cce5f6af79e28dab6da5acfbc4",
+    "vite.config.ts": "7bb19cda41187ce04c81f4ac2b31f0224b750975bddd023e4cd4cbc96f97f940"
+  },
+  "diagnostics": [
+    {
+      "code": 2688,
+      "file": null,
+      "message": "Cannot find type definition file for 'node'.\n  The file is in the program because:\n    Entry point of type library 'node' specified in compilerOptions"
+    },
+    {
+      "code": 2688,
+      "file": null,
+      "message": "Cannot find type definition file for 'vite-plugin-pwa/client'.\n  The file is in the program because:\n    Entry point of type library 'vite-plugin-pwa/client' specified in compilerOptions"
+    },
+    {
+      "code": 2688,
+      "file": null,
+      "message": "Cannot find type definition file for 'vite/client'.\n  The file is in the program because:\n    Entry point of type library 'vite/client' specified in compilerOptions"
+    },
+    {
+      "code": 2339,
+      "file": "src\\ai\\nt-executable\\runtime\\product-advice.ts",
+      "message": "Property 'executablePlanning' does not exist on type '{ [P in keyof (T & RecordValue)]: TypedPropertyDescriptor<(T & RecordValue)[P]>; } & { [x: string]: PropertyDescriptor; }'."
+    }
+  ]
+}

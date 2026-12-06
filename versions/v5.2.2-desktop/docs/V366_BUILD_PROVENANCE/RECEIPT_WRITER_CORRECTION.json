@@ -1,0 +1,10 @@
+{
+  "schema": "v366-tooling-receipt-writer-correction-v002",
+  "priorToolingManifestSHA256": "65cfeffb5937cb6c1114b9989acdcf172e4c6ada7238986891875ed341d4e107",
+  "priorGuardSHA256": "f0b07eb65a4bad083c399cf06d56c8824a8ef5abbf601a5076b74fb82d6b62a0",
+  "observedFailure": "All source checks completed, then inherited writeNew rejected v002 artifact receipt location: Tooling output must remain in delivery-staging",
+  "priorSourceReceiptWritten": false,
+  "correction": "Receipt writer only: exact v002 artifact SOURCE_VERIFICATION.json path and exclusive wx create; all source assertions unchanged",
+  "originalFrozenDeliveryToolsEdited": false,
+  "typeAdaptationReceiptStillReferencesPreservedPriorToolingManifest": true
+}

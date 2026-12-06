@@ -1,0 +1,28 @@
+{
+  "schema": "v366-typecheck-execution-provenance-v002",
+  "sourceGuardFirstReceiptAttempt": {
+    "result": "source assertions completed; original helper rejected output path",
+    "correctionFile": "experiments/nt-executable-core-v7-20261115/desktop-build-staging-v002/RECEIPT_WRITER_CORRECTION.json",
+    "sourceReceiptWritten": false
+  },
+  "scopedTypecheckFirstAttempt": {
+    "sessionId": 87580,
+    "result": "failed before child sourceguard launch, no diagnostics receipt emitted",
+    "error": "spawnSync returned nonzero/null status with stdout/stderr undefined; rerun same entry with approved local subprocess permissions"
+  },
+  "scopedTypecheckApprovedRerun": {
+    "sessionId": 12424,
+    "exitCode": 0,
+    "stdout": {
+      "status": "passed",
+      "accepted": false
+    },
+    "diagnosticCount": 0,
+    "receiptSHA256": "a077cb9aa8d3e288990ef5df9721e89c13fe6ef34eb675587b9e01e33775729f"
+  },
+  "sourceGuardReceiptSHA256": "d4ab6ef1f74ce8c994ef1aa681eb39748eafcde9da24ddac05bfd9fa4d260d6e",
+  "noDiagnosticsSuppressed": true,
+  "noBuildRun": true,
+  "noWorkerQARun": true,
+  "newMotherDeals": 0
+}

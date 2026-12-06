@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "version": "5.2.2",
+  "archive": "BridgeLab-v5.2.2-desktop.zip",
+  "archiveSHA256": "8111c5f8cbe79f276b98a31a73e49f665fb4d64b6133ddc744c40ca480bc87fe",
+  "isolatedListenerStopped": true,
+  "legacyIndexSHA256": "82635a6568d1c916a4fbf6521fea67b06ac002921ff34e3026cb504e9b232d38",
+  "legacyListenerRefused": true,
+  "legacyListenerLauncherExitCodeWithClosedStdin": 0,
+  "indexSHA256": "e2aed1ce9668a57df32ce31442777cc11e470a97b45a6bcfc4d60ff54af0b555",
+  "mainBundle": "assets/index-N-XR6Nrk.js",
+  "mainSHA256": "01d23700aaa4520daa9989fd2a75a0b5365cdd7082995630736e7c8e1cbc46bf",
+  "actualPackagedLauncher": "5.2.2",
+  "coldStart": true,
+  "sameVersionListenerReuse": true,
+  "nativeModelStatus": "passed",
+  "configuredKey": false,
+  "actualProviderCalls": 0
+}

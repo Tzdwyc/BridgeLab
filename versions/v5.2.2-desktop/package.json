@@ -1,0 +1,42 @@
+{
+  "name": "bridgelab",
+  "version": "5.2.2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --manifest",
+    "build:bundle": "vite build --manifest",
+    "check:changed": "node scripts/check-v521.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "start": "node scripts/serve.mjs",
+    "test": "vitest run",
+    "test:model": "node --test tests/model-api.test.mjs",
+    "test:e2e": "playwright test",
+    "check": "node scripts/check-v521.mjs",
+    "test:dds": "node scripts/prepare-dds.mjs && vitest run tests/dds.test.ts",
+    "package": "python scripts/package-v521.py",
+    "verify:release": "python scripts/package-v521.py --verify",
+    "verify:source": "python scripts/package-v521.py --verify",
+    "verify:build": "python scripts/package-v521.py --verify",
+    "package:historical-v362": "python scripts/package-v362-release.py",
+    "verify:historical-v362": "python scripts/verify-v362-delivery.py"
+  },
+  "dependencies": {
+    "bridge-dds": "1.4.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "zustand": "^5.0.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0",
+    "vite-plugin-pwa": "^1.1.0",
+    "vitest": "^3.2.0"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "version": "5.2.2",
+  "changeScope": "version and package metadata only",
+  "baselineVersion": "5.2.1 Qwen compatibility release",
+  "sharedMainSHA256": "01d23700aaa4520daa9989fd2a75a0b5365cdd7082995630736e7c8e1cbc46bf",
+  "desktop": {
+    "path": "versions/v5.2.2-desktop/release/BridgeLab-v5.2.2-desktop.zip",
+    "sha256": "8111c5f8cbe79f276b98a31a73e49f665fb4d64b6133ddc744c40ca480bc87fe",
+    "packageFilesVerified": 695,
+    "coldStart": true,
+    "networkOriginUnchanged": true,
+    "cloudTestsPassed": 51,
+    "sourceFilesCompared": 834,
+    "versionMetadataChanges": 11,
+    "renamedByteIdenticalLaunchers": 1
+  },
+  "android": {
+    "path": "versions/v5.2.2-mobile/release/BridgeLab-v5.2.2-mobile-android.apk",
+    "sha256": "bcdfafbef00c58f9023c4c5664602aff47098ea97a131cfa889a6fedfbf02393",
+    "build": 100,
+    "upgradedFromBuild": 99,
+    "emulator": "BridgeLab_API34",
+    "installReplacePassed": true,
+    "existingSettingsRetained": true,
+    "webFilesVerified": 41
+  },
+  "priorPackageHashes": {
+    "desktop": "d31fdbb206f2dd4c59641f3dc73d5baba0886650fd46a824dba71554f5a52c8c",
+    "android": "cfb000e21605dc0c1931508617d24309f605c0bdf661d96e4108e5c5adb4bcbe"
+  },
+  "externalModelCalls": 0
+}

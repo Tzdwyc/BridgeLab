@@ -1,0 +1,100 @@
+{
+  "_App-BRtrWgho.js": {
+    "file": "assets/App-BRtrWgho.js",
+    "name": "App",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_repository-BFur_40-.js",
+      "_backup-Br3J4F_9.js",
+      "_model-CuI7alF9.js"
+    ],
+    "dynamicImports": [
+      "node_modules/workbox-window/build/workbox-window.prod.es5.mjs",
+      "_repository-BFur_40-.js",
+      "_repository-BFur_40-.js",
+      "src/ui/TutorialPage.tsx"
+    ],
+    "css": [
+      "assets/App-DRSZbDhG.css"
+    ]
+  },
+  "_App-DRSZbDhG.css": {
+    "file": "assets/App-DRSZbDhG.css",
+    "src": "_App-DRSZbDhG.css"
+  },
+  "_backup-Br3J4F_9.js": {
+    "file": "assets/backup-Br3J4F_9.js",
+    "name": "backup",
+    "isDynamicEntry": true,
+    "imports": [
+      "_repository-BFur_40-.js",
+      "_model-CuI7alF9.js"
+    ]
+  },
+  "_model-CuI7alF9.js": {
+    "file": "assets/model-CuI7alF9.js",
+    "name": "model",
+    "imports": [
+      "_repository-BFur_40-.js"
+    ]
+  },
+  "_repository-BFur_40-.js": {
+    "file": "assets/repository-BFur_40-.js",
+    "name": "repository",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ],
+    "dynamicImports": [
+      "src/library/migration.ts"
+    ]
+  },
+  "index.html": {
+    "file": "assets/index-N-XR6Nrk.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "_backup-Br3J4F_9.js",
+      "_repository-BFur_40-.js",
+      "_App-BRtrWgho.js"
+    ],
+    "css": [
+      "assets/index-DFNSQ3QP.css"
+    ]
+  },
+  "node_modules/workbox-window/build/workbox-window.prod.es5.mjs": {
+    "file": "assets/workbox-window.prod.es5-BBnX5xw4.js",
+    "name": "workbox-window.prod.es5",
+    "src": "node_modules/workbox-window/build/workbox-window.prod.es5.mjs",
+    "isDynamicEntry": true
+  },
+  "src/library/migration.ts": {
+    "file": "assets/migration-BX4vWRTI.js",
+    "name": "migration",
+    "src": "src/library/migration.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "_repository-BFur_40-.js",
+      "_model-CuI7alF9.js",
+      "index.html"
+    ]
+  },
+  "src/ui/TutorialPage.tsx": {
+    "file": "assets/TutorialPage-BhEnbOaS.js",
+    "name": "TutorialPage",
+    "src": "src/ui/TutorialPage.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_repository-BFur_40-.js",
+      "_backup-Br3J4F_9.js",
+      "_App-BRtrWgho.js",
+      "_model-CuI7alF9.js"
+    ],
+    "css": [
+      "assets/TutorialPage-BXaACqAg.css"
+    ]
+  }
+}

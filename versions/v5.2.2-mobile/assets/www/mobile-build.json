@@ -1,0 +1,201 @@
+{
+  "desktopVersion": "5.2.2",
+  "desktopMainBundle": "index-N-XR6Nrk.js",
+  "desktopDistFiles": [
+    {
+      "path": ".vite/manifest.json",
+      "sha256": "d01ccf4847033b7bc4822415e988603860792f24c7004dfb7a93926299b423c8",
+      "bytes": 2441
+    },
+    {
+      "path": "assets/App-BRtrWgho.js",
+      "sha256": "3821c79c4d7d95335ee6ba7200c98da051c67851401f183237f096cc82865076",
+      "bytes": 328884
+    },
+    {
+      "path": "assets/App-DRSZbDhG.css",
+      "sha256": "4227570cdf7b0b9dc8b207f25d879b45dd378c91c9a07901962928fb1d62cc0a",
+      "bytes": 175627
+    },
+    {
+      "path": "assets/TutorialPage-BXaACqAg.css",
+      "sha256": "a97c239b74c1d8295b8317af5949ff71623aca35fdee95e7941d0227c832c6fa",
+      "bytes": 7241
+    },
+    {
+      "path": "assets/TutorialPage-BhEnbOaS.js",
+      "sha256": "53da6dbdc7e6c9813e777b9cd11f2a8927e494023df803cbb514df812a7ef0ad",
+      "bytes": 176343
+    },
+    {
+      "path": "assets/backup-Br3J4F_9.js",
+      "sha256": "1968fb468f3f3babb4a1c8b5584449aab6ed6d8e38687166a789d9ea6e136b3f",
+      "bytes": 12681
+    },
+    {
+      "path": "assets/bidding-advisor-worker-nBCHHVSz.js",
+      "sha256": "6b03193ee5b6b950a84cc34b2d8d7a68328cbff56d27cbfe7b87be5886bfe9c7",
+      "bytes": 934359
+    },
+    {
+      "path": "assets/index-DFNSQ3QP.css",
+      "sha256": "066626f2472a8d8c2b0259dea6eee5e26a848c9ec1afee2b4cd3c88f15111682",
+      "bytes": 3733
+    },
+    {
+      "path": "assets/index-N-XR6Nrk.js",
+      "sha256": "01d23700aaa4520daa9989fd2a75a0b5365cdd7082995630736e7c8e1cbc46bf",
+      "bytes": 225667
+    },
+    {
+      "path": "assets/migration-BX4vWRTI.js",
+      "sha256": "72a0a2f8302aa88385613afea67541edc0b4c566fc568f1232ba96c61c6bb35c",
+      "bytes": 7405
+    },
+    {
+      "path": "assets/model-CuI7alF9.js",
+      "sha256": "0873755418d29b1846751ec72157039046f8bdfe4e6e8fd208a7915aa7c4bf6e",
+      "bytes": 2233
+    },
+    {
+      "path": "assets/play-advisor-worker-VEKK8g4N.js",
+      "sha256": "512643849253ed733d5f426787ad33f366b180d47a5f6e905b213552c1fb2025",
+      "bytes": 1216308
+    },
+    {
+      "path": "assets/repository-BFur_40-.js",
+      "sha256": "84c02b0784a84aa12a4e1297eed133b322e21d9bb511f5684e41ea29a54c0ef7",
+      "bytes": 1049360
+    },
+    {
+      "path": "assets/workbox-window.prod.es5-BBnX5xw4.js",
+      "sha256": "cadd21be4a88598a4dec91a26a025df0a5790ff6baec54a884e401c3f5c95557",
+      "bytes": 5748
+    },
+    {
+      "path": "assets/worker-DuxcIqkF.js",
+      "sha256": "cab0101c242a67844c28b289fdc4de4a8817440ffef64df2db3e9ed742d4cb94",
+      "bytes": 502030
+    },
+    {
+      "path": "fonts/FONT_SOURCES.json",
+      "sha256": "659dd42605d3ef462d7b38105a42b497a153fcbd1b7482238e0e50940bfd605f",
+      "bytes": 1594
+    },
+    {
+      "path": "fonts/InterVariable.woff2",
+      "sha256": "693b77d4f32ee9b8bfc995589b5fad5e99adf2832738661f5402f9978429a8e3",
+      "bytes": 352240
+    },
+    {
+      "path": "fonts/LICENSE-Inter.txt",
+      "sha256": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+      "bytes": 4380
+    },
+    {
+      "path": "fonts/LICENSE-SourceHanSans.txt",
+      "sha256": "fcac737e761ec63dbfbdce11030a1780161920d80315edba9c8beff1c2bac5a2",
+      "bytes": 4463
+    },
+    {
+      "path": "fonts/LICENSE-SourceSerif.md",
+      "sha256": "75784a295293a8992f5a8d99210566e0064a012e6dab6731305e3787f15896c7",
+      "bytes": 4492
+    },
+    {
+      "path": "fonts/SourceHanSansCN-VF.woff2",
+      "sha256": "7087698d52240614659957608d8c4ad446759aee3208409dc9f566412e7af8f4",
+      "bytes": 7995716
+    },
+    {
+      "path": "fonts/SourceSerif4-Roman.woff2",
+      "sha256": "f146ee102dddcc5bc7a2cf4af5bcf129832195941b92bd0a512626f390688c1e",
+      "bytes": 426716
+    },
+    {
+      "path": "icon.svg",
+      "sha256": "21eb715e7fbbe35047e931999b9e9bc37818618c2c8509e484644648871771b7",
+      "bytes": 479
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sha256": "8af9bd81b6a139c02e84e55feba0d6b6a07fa92f5108b8650266db192a46e2bf",
+      "bytes": 1029
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sha256": "f31693fedb2e2cc1c7a96a0d824d47f8a2d697633de11c71f7e87c8877f5c0d4",
+      "bytes": 2976
+    },
+    {
+      "path": "icons/maskable-512.png",
+      "sha256": "f31693fedb2e2cc1c7a96a0d824d47f8a2d697633de11c71f7e87c8877f5c0d4",
+      "bytes": 2976
+    },
+    {
+      "path": "index.html",
+      "sha256": "e2aed1ce9668a57df32ce31442777cc11e470a97b45a6bcfc4d60ff54af0b555",
+      "bytes": 769
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "1f6295151f881082d33a6e8dadd8227071afbf63b3571b18d28700c4c185c38c",
+      "bytes": 494
+    },
+    {
+      "path": "models/sl/original-sl/LICENSE",
+      "sha256": "ebbf553a281b9f85e21adf30f4dc92e452b3bc1737afcd0695ffddc38e63e677",
+      "bytes": 11362
+    },
+    {
+      "path": "models/sl/original-sl/NOTICE.txt",
+      "sha256": "d5aef53caceebba3cbee469b381297c9ac2ae0edf499812175dc500fb3950ac0",
+      "bytes": 482
+    },
+    {
+      "path": "models/sl/original-sl/sl.bin",
+      "sha256": "96cc4c3c993d168657e216b8b3bf3ebb681493b965dd6c908ecdee14d45b375f",
+      "bytes": 14725276
+    },
+    {
+      "path": "models/sl/original-sl/sl.json",
+      "sha256": "ca0a297cb401400465ef0a40088348db2f2241816da11f9ce948c3bcf4b572e9",
+      "bytes": 1490
+    },
+    {
+      "path": "models/sl/paired-value-v16.json",
+      "sha256": "6bb521e44145b85d99b3ee66b82d671fd692224c745b40420dd19a88da9d814f",
+      "bytes": 21799
+    },
+    {
+      "path": "models/sl/seed101-epoch08/LICENSE",
+      "sha256": "ebbf553a281b9f85e21adf30f4dc92e452b3bc1737afcd0695ffddc38e63e677",
+      "bytes": 11362
+    },
+    {
+      "path": "models/sl/seed101-epoch08/NOTICE.txt",
+      "sha256": "d5aef53caceebba3cbee469b381297c9ac2ae0edf499812175dc500fb3950ac0",
+      "bytes": 482
+    },
+    {
+      "path": "models/sl/seed101-epoch08/sl.bin",
+      "sha256": "41556ff0f83ced20eeea66a853b87269f3de0ac62b1aca75abce4bf9a63275e3",
+      "bytes": 14725276
+    },
+    {
+      "path": "models/sl/seed101-epoch08/sl.json",
+      "sha256": "ca0a297cb401400465ef0a40088348db2f2241816da11f9ce948c3bcf4b572e9",
+      "bytes": 1490
+    },
+    {
+      "path": "sw.js",
+      "sha256": "0e14852baf9ea8591e628bf11fe131ac435c1727a4c961e28c03a6cd8e99a6bd",
+      "bytes": 3500
+    },
+    {
+      "path": "workbox-778a14ff.js",
+      "sha256": "02b098946250b3f87ddbaa02070a556fa34a2d69b39998ec8e45d81c0f469746",
+      "bytes": 15242
+    }
+  ]
+}
